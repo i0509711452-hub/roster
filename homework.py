@@ -1,4 +1,6 @@
 # סעיף 1
+import copy
+
 define_agents=["Alpha","Bravo","Charlie", "Delata", "Ehco"]
 print(define_agents[0],define_agents[-1])
 # סעיף 3
@@ -19,3 +21,7 @@ print(len(define_agents))
 Scores=[42,17,95,8,61]
 print(max(Scores),min(Scores))
 # סעיף 10
+define_agents_copy = define_agents.copy()
+define_agents_copy[0] = "avi"
+print(define_agents_copy)
+print(define_agents)
